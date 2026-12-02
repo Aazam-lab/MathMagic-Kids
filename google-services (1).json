@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "11772729606",
+    "project_id": "mathmagic-kids",
+    "storage_bucket": "mathmagic-kids.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:11772729606:android:3298189a80f50f94456687",
+        "android_client_info": {
+          "package_name": "com.aazamlab.mathmagickids"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAwo7KUXIc6ukAj5goYkA1QdtrDkMCMCqg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
